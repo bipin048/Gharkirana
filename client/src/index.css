@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-muted font-sans text-slate-800 antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand-green/20 text-brand-green-dark;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .page-section {
+    @apply py-12 md:py-16 lg:py-20;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-brand-green px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-brand-green-dark hover:shadow-glow active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-green/30 hover:bg-brand-green-light hover:text-brand-green-dark active:translate-y-0;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-red px-4 py-2 text-sm font-semibold text-white transition-all hover:bg-red-700 active:scale-[0.98];
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 outline-none transition-all placeholder:text-slate-400 focus:border-brand-green focus:ring-4 focus:ring-brand-green/10;
+  }
+
+  .form-label {
+    @apply mb-1.5 block text-sm font-medium text-slate-700;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-100 bg-white p-6 shadow-card transition-all duration-300;
+  }
+
+  .card-interactive {
+    @apply card hover:-translate-y-1 hover:border-slate-200 hover:shadow-card-hover;
+  }
+
+  .card-flat {
+    @apply rounded-2xl border border-slate-100 bg-white p-6;
+  }
+
+  .glass-header {
+    @apply border-b border-slate-200/60 bg-white/80 backdrop-blur-xl backdrop-saturate-150;
+  }
+
+  .section-eyebrow {
+    @apply inline-flex items-center rounded-full border border-brand-green/20 bg-brand-green-light px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-green;
+  }
+
+  .section-title {
+    @apply text-2xl font-bold tracking-tight text-slate-900 md:text-3xl lg:text-4xl;
+  }
+
+  .section-subtitle {
+    @apply mt-3 max-w-2xl text-base leading-relaxed text-slate-500 md:text-lg;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+
+  .badge-green {
+    @apply badge bg-brand-green-light text-brand-green;
+  }
+
+  .badge-yellow {
+    @apply badge bg-brand-yellow-light text-amber-700;
+  }
+
+  .badge-red {
+    @apply badge bg-brand-red-light text-brand-red;
+  }
+
+  .badge-blue {
+    @apply badge bg-brand-blue-light text-brand-blue;
+  }
+
+  .qty-control {
+    @apply flex items-center gap-1 rounded-xl border border-slate-200 bg-slate-50/50 p-1;
+  }
+
+  .qty-btn {
+    @apply rounded-lg p-2 text-slate-600 transition-colors hover:bg-white hover:text-slate-900 hover:shadow-sm;
+  }
+
+  .nav-link {
+    @apply relative text-sm font-medium text-slate-600 transition-colors hover:text-brand-green;
+  }
+
+  .nav-link-active {
+    @apply text-brand-green;
+  }
+
+  .divider {
+    @apply border-t border-slate-100;
+  }
+
+  .auth-shell {
+    @apply relative flex min-h-[calc(100vh-4rem)] items-center justify-center overflow-hidden px-4 py-12;
+  }
+
+  .auth-panel {
+    @apply card w-full max-w-md animate-slide-up border-slate-200/80 shadow-card-hover;
+  }
+
+  .stat-card {
+    @apply card relative overflow-hidden;
+  }
+
+  .admin-table {
+    @apply w-full min-w-[900px] text-sm;
+  }
+
+  .admin-table th {
+    @apply border-b border-slate-100 bg-slate-50/80 px-4 py-3.5 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+  }
+
+  .admin-table td {
+    @apply border-b border-slate-50 px-4 py-3.5 text-slate-700;
+  }
+
+  .admin-table tbody tr {
+    @apply transition-colors hover:bg-slate-50/60;
+  }
+}
